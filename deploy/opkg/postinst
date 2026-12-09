@@ -1,0 +1,6 @@
+#!/bin/sh
+
+/etc/init.d/homed-custom-gree enable
+/etc/init.d/homed-custom-gree start
+
+exit 0

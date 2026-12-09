@@ -1,0 +1,6 @@
+#!/bin/bash
+
+systemctl stop homed-custom-gree.service
+systemctl disable homed-custom-gree.service
+
+exit 0

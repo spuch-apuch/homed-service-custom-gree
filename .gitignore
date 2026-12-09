@@ -1,0 +1,10 @@
+*.user.*
+*.user
+.DS_Store
+.vscode
+build
+build-arm
+build-a7
+build-aarch64
+build-amd64
+dist

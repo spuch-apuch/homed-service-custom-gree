@@ -1,0 +1,14 @@
+{
+  "admin/homed":
+  {
+    "title": "HOMEd",
+    "action": {"type": "firstchild"},
+    "depends": {"acl": ["luci-app-homed-custom-gree"]},
+    "order": 60
+  },
+  "admin/homed/custom-gree":
+  {
+    "title": "Custom-Gree Service Configuration",
+    "action": {"type": "view", "path": "homed/custom-gree"}
+  }
+}
